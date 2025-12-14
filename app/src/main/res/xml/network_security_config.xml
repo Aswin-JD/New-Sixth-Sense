@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Allow cleartext traffic for local network connections -->
+        <!-- WiFi P2P Subnet - Direct IPs -->
+        <domain includeSubdomains="false">192.168.49.1</domain>
+        <domain includeSubdomains="false">192.168.49.2</domain>
+        <domain includeSubdomains="false">192.168.49.3</domain>
+        <domain includeSubdomains="false">192.168.49.4</domain>
+        <domain includeSubdomains="false">192.168.49.5</domain>
+        <domain includeSubdomains="false">192.168.49.6</domain>
+        <domain includeSubdomains="false">192.168.49.7</domain>
+        <domain includeSubdomains="false">192.168.49.8</domain>
+        <domain includeSubdomains="false">192.168.49.9</domain>
+        <domain includeSubdomains="false">192.168.49.10</domain>
+        <domain includeSubdomains="false">192.168.49.11</domain>
+        <domain includeSubdomains="false">192.168.49.12</domain>
+        <domain includeSubdomains="false">192.168.49.13</domain>
+        <domain includeSubdomains="false">192.168.49.14</domain>
+        <domain includeSubdomains="false">192.168.49.15</domain>
+        
+        <!-- Other local ranges -->
+        <domain includeSubdomains="false">192.168.0.0</domain>
+        <domain includeSubdomains="false">10.0.0.0</domain>
+        <domain includeSubdomains="false">172.16.0.0</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+    
+    <!-- Fallback: Allow cleartext globally for this sample app to ensure P2P works -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config> 
