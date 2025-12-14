@@ -1,5 +1,87 @@
 <resources>
-    <string name="app_name">GlassesSDKSample</string>
+    <!-- App Name -->
+    <string name="app_name">Kenesis</string>
+    
+    <!-- Navigation -->
+    <string name="nav_stream">Stream</string>
+    <string name="nav_focus">Focus</string>
+    <string name="nav_gallery">Gallery</string>
+    
+    <!-- Splash -->
+    <string name="splash_tagline">Your Second Brain</string>
+    
+    <!-- Home/Stream Tab -->
+    <string name="greeting_morning">Good Morning</string>
+    <string name="greeting_afternoon">Good Afternoon</string>
+    <string name="greeting_evening">Good Evening</string>
+    <string name="search_hint">Ask your brain...</string>
+    <string name="section_today">Today</string>
+    <string name="section_this_week">This Week</string>
+    <string name="section_earlier">Earlier</string>
+    
+    <!-- Device Card -->
+    <string name="device_name">KenVis V2</string>
+    <string name="device_owner">%s\'s</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_connecting">Connecting...</string>
+    <string name="status_active">Active</string>
+    <string name="btn_connect">Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="firmware_version">Firmware v%s • Stable</string>
+    <string name="battery_level">%d%%</string>
+    
+    <!-- Memory -->
+    <string name="memory_title">Memory</string>
+    <string name="memory_empty">No memories yet</string>
+    <string name="memory_time_spent">You spent %1$s at %2$s</string>
+    <string name="memory_photos_more">+%d</string>
+    
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_people">People</string>
+    <string name="filter_places">Places</string>
+    <string name="filter_objects">Objects</string>
+    
+    <!-- Focus/Neural Map -->
+    <string name="neural_map_title">Neural Map</string>
+    <string name="neural_map_hint">Drag to explore connections</string>
+    <string name="neural_map_empty">Build connections by capturing memories</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_week">Week</string>
+    <string name="filter_month">Month</string>
+    <string name="filter_year">Year</string>
+    
+    <!-- Self Tab -->
+    <string name="self_title">Self</string>
+    <string name="gallery_empty">No photos downloaded yet</string>
+    
+    <!-- Tools -->
+    <string name="tool_take_photo">Take Photo</string>
+    <string name="tool_start_video">Start Video</string>
+    <string name="tool_stop_video">Stop Video</string>
+    <string name="tool_start_audio">Start Audio</string>
+    <string name="tool_stop_audio">Stop Audio</string>
+    <string name="tool_ai_capture">AI Capture</string>
+    <string name="tool_download_media">Download Media</string>
+    <string name="tool_sync_time">Sync Time</string>
+    <string name="tool_bt_pair">Bluetooth Pair</string>
+    
+    <!-- Status Messages -->
+    <string name="msg_connecting">Connecting to glasses...</string>
+    <string name="msg_connected">Connected successfully</string>
+    <string name="msg_disconnected">Disconnected from glasses</string>
+    <string name="msg_downloading">Downloading media...</string>
+    <string name="msg_download_complete">Download complete</string>
+    <string name="msg_photo_taken">Photo captured</string>
+    <string name="msg_video_started">Recording started</string>
+    <string name="msg_video_stopped">Recording stopped</string>
+    
+    <!-- Privacy -->
+    <string name="privacy_mode">Privacy Mode</string>
+    <string name="privacy_mode_desc">When enabled, no data is recorded</string>
+    
+    <!-- Legacy strings (preserved for compatibility) -->
     <string name="text_1">Scan</string>
     <string name="text_2">Reconnect</string>
     <string name="text_3">Disconnect</string>
@@ -16,4 +98,20 @@
     <string name="text_13">Get Volume</string>
     <string name="text_14">Get Media Count</string>
     <string name="text_15">BLE+WiFi P2P Download</string>
+    
+    <!-- TODO Markers -->
+    <string name="todo_backend_pending">[Backend Pending]</string>
+    <string name="todo_feature_coming">Coming Soon</string>
+    
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_connection">Connection</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_section_download">Download</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_auto_connect">Auto Connect</string>
+    <string name="settings_auto_connect_desc">Automatically connect to last paired glasses</string>
+    <string name="settings_auto_download">Auto Download</string>
+    <string name="settings_auto_download_desc">Download new media when glasses connect</string>
+    <string name="settings_version">Version</string>
 </resources>

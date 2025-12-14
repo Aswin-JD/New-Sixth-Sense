@@ -3,13 +3,13 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#121212">
+    android:background="@color/kenesis_primary_dark">
 
     <androidx.appcompat.widget.Toolbar
         android:id="@+id/toolbar"
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
-        android:background="#1F1F1F"
+        android:background="@color/kenesis_surface"
         android:elevation="4dp"
         android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
         
@@ -17,9 +17,9 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Glasses Gallery"
-            android:textColor="#FFFFFF"
+            android:fontFamily="@font/nippo_bold"
+            android:textColor="@color/kenesis_text_primary"
             android:textSize="20sp"
-            android:textStyle="bold"
             android:layout_gravity="center" />
             
     </androidx.appcompat.widget.Toolbar>
@@ -40,8 +40,9 @@
             android:id="@+id/tvEmpty"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="No photos found."
-            android:textColor="#888888"
+            android:text="@string/gallery_empty"
+            android:fontFamily="@font/suisse_intl_regular"
+            android:textColor="@color/kenesis_text_secondary"
             android:textSize="16sp"
             android:layout_gravity="center"
             android:visibility="gone" />

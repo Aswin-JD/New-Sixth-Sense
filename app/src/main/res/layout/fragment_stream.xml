@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/kenesis_primary_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md">
+
+        <!-- Header: Greeting and Date -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="@dimen/spacing_lg">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvGreeting"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/Kenesis.Text.Headline1"
+                    tools:text="Good Evening" />
+
+                <TextView
+                    android:id="@+id/tvDate"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    style="@style/Kenesis.Text.DateTime"
+                    android:layout_marginTop="@dimen/spacing_xxs"
+                    tools:text="Saturday, 14 Dec" />
+            </LinearLayout>
+
+            <!-- Avatar placeholder -->
+            <ImageView
+                android:id="@+id/ivAvatar"
+                android:layout_width="@dimen/avatar_size"
+                android:layout_height="@dimen/avatar_size"
+                android:background="@drawable/bg_search_bar"
+                android:padding="@dimen/spacing_xs"
+                android:src="@drawable/ic_tab_self"
+                app:tint="@color/kenesis_text_secondary" />
+        </LinearLayout>
+
+        <!-- Device Card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/deviceCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            app:cardBackgroundColor="@android:color/transparent"
+            app:cardElevation="0dp"
+            app:cardCornerRadius="@dimen/card_radius_xl">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_device_card"
+                android:padding="@dimen/spacing_md">
+
+                <!-- Device Name -->
+                <TextView
+                    android:id="@+id/tvDeviceName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/device_name"
+                    style="@style/Kenesis.Text.DeviceName"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Status Row -->
+                <LinearLayout
+                    android:id="@+id/statusRow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvDeviceName">
+
+                    <ImageView
+                        android:id="@+id/ivStatusIndicator"
+                        android:layout_width="8dp"
+                        android:layout_height="8dp"
+                        android:src="@drawable/ic_status_disconnected" />
+
+                    <TextView
+                        android:id="@+id/tvDeviceStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/spacing_xs"
+                        style="@style/Kenesis.Text.Label"
+                        android:text="@string/status_disconnected"
+                        android:textColor="@color/kenesis_status_disconnected" />
+                </LinearLayout>
+
+                <!-- Firmware Version -->
+                <TextView
+                    android:id="@+id/tvFirmwareVersion"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    style="@style/Kenesis.Text.Caption"
+                    tools:text="Firmware v1.0 • Stable"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/statusRow" />
+
+                <!-- Battery -->
+                <LinearLayout
+                    android:id="@+id/batteryRow"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvFirmwareVersion">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_size_sm"
+                        android:layout_height="@dimen/icon_size_sm"
+                        android:src="@drawable/ic_battery"
+                        app:tint="@color/kenesis_text_secondary" />
+
+                    <TextView
+                        android:id="@+id/tvBatteryLevel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/spacing_xs"
+                        style="@style/Kenesis.Text.Label"
+                        android:text="--"
+                        android:textColor="@color/kenesis_battery_full" />
+                </LinearLayout>
+
+                <!-- Connect Button -->
+                <Button
+                    android:id="@+id/btnConnect"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginTop="@dimen/spacing_md"
+                    android:text="@string/btn_connect"
+                    style="@style/Kenesis.Button.Primary"
+                    android:paddingHorizontal="@dimen/spacing_lg"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/batteryRow" />
+
+                <!-- Glasses Image Placeholder (right side) -->
+                <ImageView
+                    android:id="@+id/ivGlasses"
+                    android:layout_width="120dp"
+                    android:layout_height="80dp"
+                    android:layout_marginEnd="@dimen/spacing_xs"
+                    android:alpha="0.6"
+                    android:src="@drawable/ic_tab_focus"
+                    app:tint="@color/kenesis_text_secondary"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Search Bar -->
+        <LinearLayout
+            android:id="@+id/searchBar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/search_bar_height"
+            android:background="@drawable/bg_search_bar"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="@dimen/spacing_md"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_md"
+                android:layout_height="@dimen/icon_size_md"
+                android:src="@drawable/ic_search"
+                app:tint="@color/kenesis_search_hint" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:text="@string/search_hint"
+                style="@style/Kenesis.Text.SearchHint" />
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_md"
+                android:layout_height="@dimen/icon_size_md"
+                android:src="@drawable/ic_microphone"
+                app:tint="@color/kenesis_accent_teal" />
+        </LinearLayout>
+
+        <!-- Quick Tools Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Quick Actions"
+            style="@style/Kenesis.Text.SectionHeader"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+        
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_lg"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:id="@+id/toolsSection"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnTakePhoto"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="📸 Photo"
+                    style="@style/Kenesis.Button.Secondary"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnStartVideo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="🎬 Start Video"
+                    style="@style/Kenesis.Button.Secondary"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnStopVideo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="⏹ Stop Video"
+                    style="@style/Kenesis.Button.Secondary"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnStartAudio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="🎙️ Start Audio"
+                    style="@style/Kenesis.Button.Secondary"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnStopAudio"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="⏹ Stop Audio"
+                    style="@style/Kenesis.Button.Secondary"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnMediaCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="📊 Media Count"
+                    style="@style/Kenesis.Button.Secondary"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/btnImportMedia"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="⬇️ Import Media"
+                    style="@style/Kenesis.Button.Primary"
+                    android:layout_marginEnd="@dimen/spacing_sm"
+                    android:textSize="12sp" />
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <!-- Today Section -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/section_today"
+            style="@style/Kenesis.Text.SectionHeader"
+            android:layout_marginBottom="@dimen/spacing_sm" />
+
+        <!-- Memory Timeline -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvMemories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            tools:listitem="@layout/item_memory_card" />
+        
+        <!-- Empty State -->
+        <TextView
+            android:id="@+id/tvNoMemories"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/memory_empty"
+            android:gravity="center"
+            android:padding="@dimen/spacing_xl"
+            style="@style/Kenesis.Text.Body2"
+            android:visibility="gone" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

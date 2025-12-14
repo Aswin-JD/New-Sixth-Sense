@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_sm"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardElevation="0dp"
+    app:cardCornerRadius="@dimen/card_radius_lg">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_memory_card"
+        android:padding="@dimen/spacing_md">
+
+        <!-- Location Icon -->
+        <ImageView
+            android:id="@+id/ivLocationIcon"
+            android:layout_width="@dimen/icon_size_md"
+            android:layout_height="@dimen/icon_size_md"
+            android:src="@drawable/ic_location"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Location Name -->
+        <TextView
+            android:id="@+id/tvMemoryLocation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            style="@style/Kenesis.Text.MemoryLocation"
+            tools:text="Rajalakshmi Engineering College"
+            app:layout_constraintEnd_toStartOf="@id/tvMockBadge"
+            app:layout_constraintStart_toEndOf="@id/ivLocationIcon"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Mock Badge (for demo data) -->
+        <TextView
+            android:id="@+id/tvMockBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DEMO"
+            android:textSize="8sp"
+            android:textColor="@color/kenesis_accent_yellow"
+            android:background="@color/kenesis_surface_elevated"
+            android:paddingHorizontal="6dp"
+            android:paddingVertical="2dp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Time Spent -->
+        <TextView
+            android:id="@+id/tvTimeSpent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:layout_marginTop="@dimen/spacing_xxs"
+            style="@style/Kenesis.Text.Body2"
+            tools:text="You spent 2h 30m"
+            app:layout_constraintStart_toEndOf="@id/ivLocationIcon"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvMemoryLocation" />
+
+        <!-- Time -->
+        <TextView
+            android:id="@+id/tvMemoryTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_sm"
+            android:layout_marginTop="@dimen/spacing_xs"
+            style="@style/Kenesis.Text.MemoryTime"
+            tools:text="2:30 PM"
+            app:layout_constraintStart_toEndOf="@id/ivLocationIcon"
+            app:layout_constraintTop_toBottomOf="@id/tvTimeSpent" />
+
+        <!-- Photo Grid Preview (placeholder) -->
+        <LinearLayout
+            android:id="@+id/photoPreviewContainer"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:orientation="horizontal"
+            android:background="@color/kenesis_surface_elevated"
+            android:gravity="center"
+            app:layout_constraintTop_toBottomOf="@id/tvMemoryTime"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Placeholder for photo thumbnails -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📸 Photo previews"
+                style="@style/Kenesis.Text.Caption" />
+        </LinearLayout>
+
+        <!-- Photo Count Badge -->
+        <TextView
+            android:id="@+id/tvPhotoCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/kenesis_accent_teal"
+            android:textColor="@color/kenesis_primary_dark"
+            android:textSize="10sp"
+            android:fontFamily="@font/suisse_intl_medium"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:layout_margin="@dimen/spacing_xs"
+            tools:text="+5"
+            app:layout_constraintBottom_toBottomOf="@id/photoPreviewContainer"
+            app:layout_constraintEnd_toEndOf="@id/photoPreviewContainer" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

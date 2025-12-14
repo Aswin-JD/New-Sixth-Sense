@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Text Styles -->
+    
+    <!-- Base Text Style - all others inherit from this -->
+    <style name="Kenesis.Text" parent="android:Widget.TextView">
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <!-- Logo/Branding -->
+    <style name="Kenesis.Text.Logo">
+        <item name="android:fontFamily">@font/moonbandit_neo_wave</item>
+        <item name="android:textSize">36sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+        <item name="android:letterSpacing">0.1</item>
+    </style>
+    
+    <!-- Headlines -->
+    <style name="Kenesis.Text.Headline1">
+        <item name="android:fontFamily">@font/nippo_bold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <style name="Kenesis.Text.Headline2">
+        <item name="android:fontFamily">@font/nippo_bold</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <style name="Kenesis.Text.Headline3">
+        <item name="android:fontFamily">@font/nippo_medium</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <!-- Section Headers -->
+    <style name="Kenesis.Text.SectionHeader">
+        <item name="android:fontFamily">@font/nippo_medium</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <!-- Body Text -->
+    <style name="Kenesis.Text.Body1">
+        <item name="android:fontFamily">@font/suisse_intl_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+    
+    <style name="Kenesis.Text.Body2">
+        <item name="android:fontFamily">@font/suisse_intl_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/kenesis_text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.4</item>
+    </style>
+    
+    <!-- Labels -->
+    <style name="Kenesis.Text.Label">
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <style name="Kenesis.Text.LabelSmall">
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/kenesis_text_secondary</item>
+    </style>
+    
+    <!-- Caption -->
+    <style name="Kenesis.Text.Caption">
+        <item name="android:fontFamily">@font/suisse_intl_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/kenesis_text_tertiary</item>
+    </style>
+    
+    <!-- Accent Text (Teal) -->
+    <style name="Kenesis.Text.Accent">
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/kenesis_accent_teal</item>
+    </style>
+    
+    <!-- Device Name -->
+    <style name="Kenesis.Text.DeviceName">
+        <item name="android:fontFamily">@font/nippo_bold</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <!-- Time/Date -->
+    <style name="Kenesis.Text.DateTime">
+        <item name="android:fontFamily">@font/suisse_intl_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/kenesis_accent_yellow</item>
+    </style>
+    
+    <!-- Status Badge -->
+    <style name="Kenesis.Text.StatusBadge">
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/kenesis_accent_teal</item>
+    </style>
+    
+    <!-- Nav Label -->
+    <style name="Kenesis.Text.NavLabel">
+        <item name="android:fontFamily">@font/nippo_medium</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    
+    <!-- Search Hint -->
+    <style name="Kenesis.Text.SearchHint">
+        <item name="android:fontFamily">@font/suisse_intl_regular</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/kenesis_search_hint</item>
+    </style>
+    
+    <!-- Memory Location -->
+    <style name="Kenesis.Text.MemoryLocation">
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/kenesis_text_primary</item>
+    </style>
+    
+    <!-- Memory Time -->
+    <style name="Kenesis.Text.MemoryTime">
+        <item name="android:fontFamily">@font/suisse_intl_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/kenesis_text_tertiary</item>
+    </style>
+    
+    <!-- Dimensions -->
+    <dimen name="spacing_xxs">4dp</dimen>
+    <dimen name="spacing_xs">8dp</dimen>
+    <dimen name="spacing_sm">12dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    
+    <dimen name="card_radius_sm">8dp</dimen>
+    <dimen name="card_radius_md">12dp</dimen>
+    <dimen name="card_radius_lg">16dp</dimen>
+    <dimen name="card_radius_xl">20dp</dimen>
+    
+    <dimen name="button_height">48dp</dimen>
+    <dimen name="icon_size_sm">20dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_lg">32dp</dimen>
+    
+    <dimen name="avatar_size">40dp</dimen>
+    <dimen name="device_card_height">180dp</dimen>
+    <dimen name="nav_bar_height">64dp</dimen>
+    <dimen name="search_bar_height">52dp</dimen>
+</resources>

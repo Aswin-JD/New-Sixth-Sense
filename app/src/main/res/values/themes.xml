@@ -1,14 +1,105 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Kenesis 2.0 Dark Theme -->
     <style name="Theme.GlassesSDKSample" parent="Theme.MaterialComponents.DayNight.NoActionBar">
-        <!-- Primary brand color. -->
-        <item name="colorPrimary">@color/purple_500</item>
-        <!-- Secondary brand color. -->
-        <!-- Status bar color. -->
-        <!-- Customize your theme here. -->
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/kenesis_accent_teal</item>
+        <item name="colorPrimaryVariant">@color/kenesis_primary_teal</item>
+        <item name="colorOnPrimary">@color/kenesis_primary_dark</item>
+        
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/kenesis_accent_yellow</item>
+        <item name="colorSecondaryVariant">@color/kenesis_accent_orange</item>
+        <item name="colorOnSecondary">@color/kenesis_primary_dark</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/kenesis_primary_dark</item>
+        <item name="colorSurface">@color/kenesis_surface</item>
+        <item name="colorOnSurface">@color/kenesis_text_primary</item>
+        
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/kenesis_primary_darker</item>
+        <item name="android:navigationBarColor">@color/kenesis_primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        
+        <!-- Window settings -->
         <item name="windowActionBar">false</item>
         <item name="windowNoTitle">true</item>
-        <!--        <item name="android:navigationBarColor">@color/g_bg_color</item>-->
-
+        
+        <!-- Bottom Navigation styling -->
+        <item name="bottomNavigationStyle">@style/Kenesis.BottomNavigation</item>
+        
+        <!-- Material Components -->
+        <item name="materialCardViewStyle">@style/Kenesis.CardView</item>
+        <item name="chipStyle">@style/Kenesis.Chip</item>
+    </style>
+    
+    <!-- Splash Screen Theme -->
+    <style name="Theme.Kenesis.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_splash_gradient</item>
+        <item name="android:statusBarColor">@color/kenesis_splash_gradient_start</item>
+        <item name="android:navigationBarColor">@color/kenesis_splash_gradient_end</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    
+    <!-- Bottom Navigation Style -->
+    <style name="Kenesis.BottomNavigation" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="android:background">@color/kenesis_nav_background</item>
+        <item name="itemIconTint">@color/nav_item_color</item>
+        <item name="itemTextColor">@color/nav_item_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="itemRippleColor">@color/kenesis_accent_teal_dim</item>
+    </style>
+    
+    <!-- Card View Style -->
+    <style name="Kenesis.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/kenesis_surface_card</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/kenesis_card_border</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+    
+    <!-- Device Card Style (larger radius) -->
+    <style name="Kenesis.CardView.Device">
+        <item name="cardCornerRadius">20dp</item>
+    </style>
+    
+    <!-- Memory Card Style -->
+    <style name="Kenesis.CardView.Memory">
+        <item name="cardCornerRadius">12dp</item>
+    </style>
+    
+    <!-- Chip Style -->
+    <style name="Kenesis.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/chip_background_color</item>
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipMinHeight">36dp</item>
+    </style>
+    
+    <!-- Button Styles -->
+    <style name="Kenesis.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/kenesis_accent_teal</item>
+        <item name="android:textColor">@color/kenesis_primary_dark</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    
+    <style name="Kenesis.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/kenesis_accent_teal</item>
+        <item name="android:textColor">@color/kenesis_accent_teal</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+    
+    <style name="Kenesis.Button.Danger" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/kenesis_accent_coral</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:fontFamily">@font/suisse_intl_medium</item>
+        <item name="android:textAllCaps">false</item>
     </style>
 </resources>

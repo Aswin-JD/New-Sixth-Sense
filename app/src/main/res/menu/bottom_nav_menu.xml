@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_stream"
+        android:icon="@drawable/ic_tab_stream"
+        android:title="@string/nav_stream"/>
+    <item
+        android:id="@+id/nav_focus"
+        android:icon="@drawable/ic_tab_focus"
+        android:title="@string/nav_focus"/>
+    <item
+        android:id="@+id/nav_gallery"
+        android:icon="@drawable/ic_tab_self"
+        android:title="@string/nav_gallery"/>
+</menu>
+

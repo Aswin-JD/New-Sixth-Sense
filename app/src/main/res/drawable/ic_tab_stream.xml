@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Stream/Wave icon -->
+    <path
+        android:fillColor="#5A6A67"
+        android:pathData="M3,12c0,0 2,-4 5,-4s3,8 6,8s5,-4 5,-4M3,8c0,0 2,-4 5,-4s3,8 6,8s5,-4 5,-4M3,16c0,0 2,-4 5,-4s3,8 6,8s5,-4 5,-4"
+        android:strokeWidth="2"
+        android:strokeColor="#5A6A67"
+        android:fillType="nonZero"/>
+</vector>

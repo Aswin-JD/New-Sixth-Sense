@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/kenesis_surface"
+    android:padding="@dimen/spacing_md">
+
+    <!-- Handle bar indicator -->
+    <View
+        android:layout_width="40dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/spacing_md"
+        android:background="@color/kenesis_text_tertiary" />
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Quick Actions"
+        style="@style/Kenesis.Text.Headline3"
+        android:layout_marginBottom="@dimen/spacing_md" />
+
+    <!-- Camera Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📷 Camera"
+        style="@style/Kenesis.Text.LabelSmall"
+        android:layout_marginBottom="@dimen/spacing_xs" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/spacing_md">
+
+        <Button
+            android:id="@+id/btnToolPhoto"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Take Photo"
+            style="@style/Kenesis.Button.Primary"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolVideoStart"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Start Video"
+            style="@style/Kenesis.Button.Secondary"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolVideoStop"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Stop Video"
+            style="@style/Kenesis.Button.Danger"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Audio Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🎙️ Audio"
+        style="@style/Kenesis.Text.LabelSmall"
+        android:layout_marginBottom="@dimen/spacing_xs" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/spacing_md">
+
+        <Button
+            android:id="@+id/btnToolAudioStart"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Start Audio"
+            style="@style/Kenesis.Button.Secondary"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolAudioStop"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Stop Audio"
+            style="@style/Kenesis.Button.Danger"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolAiCapture"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="AI Capture"
+            style="@style/Kenesis.Button.Primary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Device Section -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚙️ Device"
+        style="@style/Kenesis.Text.LabelSmall"
+        android:layout_marginBottom="@dimen/spacing_xs" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/spacing_sm">
+
+        <Button
+            android:id="@+id/btnToolSyncTime"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Sync Time"
+            style="@style/Kenesis.Button.Secondary"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolVersion"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Version"
+            style="@style/Kenesis.Button.Secondary"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolVolume"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Volume"
+            style="@style/Kenesis.Button.Secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/spacing_md">
+
+        <Button
+            android:id="@+id/btnToolMediaCount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Media Count"
+            style="@style/Kenesis.Button.Secondary"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolBtPair"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="BT Pair"
+            style="@style/Kenesis.Button.Secondary"
+            android:layout_marginEnd="@dimen/spacing_xs"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/btnToolRegisterListener"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Register"
+            style="@style/Kenesis.Button.Secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Download Section -->
+    <Button
+        android:id="@+id/btnToolDownload"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="📥 Download Media (WiFi P2P)"
+        style="@style/Kenesis.Button.Primary"
+        android:layout_marginBottom="@dimen/spacing_md" />
+
+</LinearLayout>

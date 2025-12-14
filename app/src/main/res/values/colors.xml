@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Legacy colors (preserved) -->
     <color name="purple_200">#FFBB86FC</color>
     <color name="purple_500">#FF6200EE</color>
     <color name="purple_700">#FF3700B3</color>
@@ -8,15 +9,73 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
+    <!-- Kenesis 2.0 Design System Colors -->
+    
+    <!-- Primary Colors -->
+    <color name="kenesis_primary_dark">#0A1F1C</color>
+    <color name="kenesis_primary_darker">#050F0E</color>
+    <color name="kenesis_primary_teal">#0F3D35</color>
+    <color name="kenesis_primary_teal_light">#1A4D44</color>
+    
+    <!-- Accent Colors -->
+    <color name="kenesis_accent_teal">#00D9A6</color>
+    <color name="kenesis_accent_teal_dim">#00B88C</color>
+    <color name="kenesis_accent_yellow">#F5A623</color>
+    <color name="kenesis_accent_orange">#FF6B35</color>
+    <color name="kenesis_accent_coral">#E85D4C</color>
+    
+    <!-- Surface Colors -->
+    <color name="kenesis_surface">#122A26</color>
+    <color name="kenesis_surface_elevated">#1A3832</color>
+    <color name="kenesis_surface_card">#0D2925</color>
+    <color name="kenesis_card_border">#1E4A42</color>
+    
+    <!-- Text Colors -->
+    <color name="kenesis_text_primary">#FFFFFF</color>
+    <color name="kenesis_text_secondary">#8A9A97</color>
+    <color name="kenesis_text_tertiary">#5A6A67</color>
+    <color name="kenesis_text_hint">#4A5A57</color>
+    
+    <!-- Status Colors -->
+    <color name="kenesis_status_connected">#00D9A6</color>
+    <color name="kenesis_status_disconnected">#E85D4C</color>
+    <color name="kenesis_status_active">#00D9A6</color>
+    <color name="kenesis_status_warning">#F5A623</color>
+    
+    <!-- Battery Colors -->
+    <color name="kenesis_battery_full">#00D9A6</color>
+    <color name="kenesis_battery_medium">#F5A623</color>
+    <color name="kenesis_battery_low">#E85D4C</color>
+    
+    <!-- Navigation Colors -->
+    <color name="kenesis_nav_selected">#00D9A6</color>
+    <color name="kenesis_nav_unselected">#5A6A67</color>
+    <color name="kenesis_nav_background">#0A1F1C</color>
+    
+    <!-- Gradient Colors -->
+    <color name="kenesis_gradient_start">#0A1F1C</color>
+    <color name="kenesis_gradient_end">#0F3D35</color>
+    <color name="kenesis_splash_gradient_start">#0F3D35</color>
+    <color name="kenesis_splash_gradient_end">#0A1F1C</color>
+    
+    <!-- Search Bar -->
+    <color name="kenesis_search_bg">#1A3832</color>
+    <color name="kenesis_search_hint">#5A6A67</color>
+    
+    <!-- Chip Colors -->
+    <color name="kenesis_chip_selected_bg">#00D9A6</color>
+    <color name="kenesis_chip_selected_text">#0A1F1C</color>
+    <color name="kenesis_chip_unselected_bg">#1A3832</color>
+    <color name="kenesis_chip_unselected_text">#8A9A97</color>
 
-    <!-- 主界面 -->
+    <!-- Legacy main interface colors (preserved for compatibility) -->
     <color name="main_nv_select">#000000</color>
     <color name="main_nv_not_select">#717171</color>
     <color name="main_nv_bg">#f9f9f9</color>
     <color name="main_nv_text_bg">#2F2E41</color>
     <color name="main_line_1">#adadad</color>
 
-    <!-- title bar -->
+    <!-- title bar (preserved) -->
     <color name="title_bar_left">#2F2E41</color>
     <color name="title_bar_center">#2F2E41</color>
     <color name="title_bar_right">#FF6A00</color>
