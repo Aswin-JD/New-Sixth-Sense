@@ -1,0 +1,68 @@
+{
+  "written_at": "2026-03-04 19:56:49",
+  "session_start": "2026-03-04 19:44:00",
+  "session_duration_sec": 768.4,
+  "is_active": true,
+  "patrol_cycles": 0,
+  "total_visits": 1,
+  "counted_visits": 1,
+  "short_dwell_visits": 0,
+  "never_visited": [
+    "Zone 2",
+    "Zone 3",
+    "Zone 4",
+    "Zone 5"
+  ],
+  "station_stats": {
+    "1": {
+      "id": 1,
+      "name": "Zone 1",
+      "visits": 1,
+      "counted": 1,
+      "total_dwell": 768.41,
+      "avg_dwell": 768.41
+    },
+    "2": {
+      "id": 2,
+      "name": "Zone 2",
+      "visits": 0,
+      "counted": 0,
+      "total_dwell": 0,
+      "avg_dwell": 0.0
+    },
+    "3": {
+      "id": 3,
+      "name": "Zone 3",
+      "visits": 0,
+      "counted": 0,
+      "total_dwell": 0,
+      "avg_dwell": 0.0
+    },
+    "4": {
+      "id": 4,
+      "name": "Zone 4",
+      "visits": 0,
+      "counted": 0,
+      "total_dwell": 0,
+      "avg_dwell": 0.0
+    },
+    "5": {
+      "id": 5,
+      "name": "Zone 5",
+      "visits": 0,
+      "counted": 0,
+      "total_dwell": 0,
+      "avg_dwell": 0.0
+    }
+  },
+  "visit_log": [
+    {
+      "station_id": 1,
+      "station_name": "Zone 1",
+      "enter_time": 1772633640.96606,
+      "enter_str": "19:44:00",
+      "dwell_sec": 768.41,
+      "counted": true
+    }
+  ]
+}
