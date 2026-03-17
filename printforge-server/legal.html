@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voxelit — Legal & Policies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Cabinet+Grotesk:wght@700;800&family=Instrument+Sans:wght@400;500&display=swap">
+  <style>
+    :root {
+      --bg-void:#080808; --bg-surface:#0f0f0f; --bg-border:#252525;
+      --ink-primary:#f0ede8; --ink-secondary:#8a8680; --ink-ghost:#3a3835;
+      --amber:#e8a020;
+      --font-display:'Cabinet Grotesk',sans-serif;
+      --font-body:'Instrument Sans',sans-serif;
+      --font-mono:'JetBrains Mono',monospace;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg-void); color: var(--ink-primary);
+      font-family: var(--font-body); line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 800px; margin: 0 auto;
+    }
+    a.back {
+      font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em;
+      color: var(--amber); text-decoration: none; text-transform: uppercase;
+      display: inline-block; margin-bottom: 40px;
+    }
+    h1 {
+      font-family: var(--font-display); font-size: 48px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: -.02em; margin-bottom: 12px;
+    }
+    .update-date {
+      font-family: var(--font-mono); font-size: 11px; color: var(--ink-ghost);
+      letter-spacing: .1em; text-transform: uppercase; margin-bottom: 48px;
+    }
+    .nav-tabs {
+      display: flex; gap: 16px; margin-bottom: 48px; border-bottom: 1px solid var(--bg-border);
+      padding-bottom: 16px; overflow-x: auto;
+    }
+    .nav-tabs a {
+      color: var(--ink-secondary); text-decoration: none; font-family: var(--font-mono);
+      font-size: 12px; letter-spacing: .05em; text-transform: uppercase;
+      white-space: nowrap; padding: 8px 12px; border-radius: 4px;
+    }
+    .nav-tabs a:hover, .nav-tabs a.active {
+      color: var(--amber); background: rgba(232,160,32,.05);
+    }
+    section {
+      display: none;
+    }
+    section.active {
+      display: block;
+      animation: fadeIn 0.4s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    h2 {
+      font-family: var(--font-display); font-size: 24px; color: var(--amber);
+      margin-top: 40px; margin-bottom: 16px; text-transform: uppercase;
+    }
+    h3 {
+      font-size: 18px; margin-top: 24px; margin-bottom: 8px; color: var(--ink-primary);
+    }
+    p, li { margin-bottom: 16px; color: var(--ink-secondary); }
+    ul { padding-left: 20px; margin-bottom: 16px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="/" class="back">← Back to Storefront</a>
+    <h1>Legal & Policies</h1>
+    <div class="update-date">Last Updated: March 2026</div>
+
+    <div class="nav-tabs" id="tabs">
+      <a href="#privacy" class="active">Privacy Policy</a>
+      <a href="#terms">Terms & Conditions</a>
+      <a href="#shipping">Shipping Policy</a>
+      <a href="#refund">Refund/Cancellation</a>
+      <a href="#contact">Contact Us</a>
+    </div>
+
+    <!-- PRIVACY POLICY -->
+    <section id="privacy" class="active">
+      <h2>Privacy Policy</h2>
+      <p>Voxelit respects your privacy and is committed to protecting your personal data. This privacy policy will inform you as to how we look after your personal data when you visit our website (regardless of where you visit it from).</p>
+      <h3>1. The data we collect about you</h3>
+      <ul>
+        <li><strong>Identity Data</strong> includes your name.</li>
+        <li><strong>Contact Data</strong> includes delivery address, email address and telephone numbers.</li>
+        <li><strong>Transaction Data</strong> includes details about payments to and from you and other details of products you have purchased.</li>
+      </ul>
+      <h3>2. How we use your data</h3>
+      <p>We will only use your personal data when the law allows us to. Most commonly, we will use your personal data to perform the contract we are about to enter into or have entered into with you (e.g., printing and delivering your 3D models).</p>
+      <h3>3. Data Security</h3>
+      <p>Payments are processed securely via Razorpay. We do not store or process complete credit card details on our own servers.</p>
+    </section>
+
+    <!-- TERMS & CONDITIONS -->
+    <section id="terms">
+      <h2>Terms & Conditions</h2>
+      <p>Welcome to Voxelit. These terms and conditions outline the rules and regulations for the use of Voxelit's Website, located at voxelit.com.</p>
+      <h3>1. Services Provided</h3>
+      <p>Voxelit offers custom 3D printing services based on customer-provided STL files or models curated from public repositories like Thingiverse.</p>
+      <h3>2. Intellectual Property</h3>
+      <p>Customers must hold the necessary rights or licenses to reproduce any 3D models uploaded to the platform. Voxelit is not liable for copyright infringement resulting from user-uploaded files.</p>
+      <h3>3. Liability</h3>
+      <p>3D printed items are provided "as is". Voxelit is not liable for structural failures or unintended uses of custom-printed parts.</p>
+    </section>
+
+    <!-- SHIPPING POLICY -->
+    <section id="shipping">
+      <h2>Shipping Policy</h2>
+      <p>We aim to provide fast and secure delivery for all custom 3D prints.</p>
+      <h3>1. Dispatch Times</h3>
+      <p>Orders are typically sliced and pushed to our Bambu Lab A1 printers within 24 hours. Depending on the complexity and queue, dispatch occurs within 2-4 business days.</p>
+      <h3>2. Domestic Shipping (India)</h3>
+      <p>Standard delivery takes 3-7 business days via our courier partners. Expedited shipping options may be available at checkout.</p>
+      <h3>3. Tracking</h3>
+      <p>Once your order is processed, you can track the live printing status on our Track Order page using your unique Order ID.</p>
+    </section>
+
+    <!-- REFUND/CANCELLATION -->
+    <section id="refund">
+      <h2>Refund & Cancellation Policy</h2>
+      <p>Due to the highly customized nature of 3D printing, our refund and cancellation policies are strict.</p>
+      <h3>1. Cancellations</h3>
+      <p>Orders can only be cancelled if the printing process has not yet begun (Status: Queued). Once an order enters the "Slicing" or "Printing" stage, materials and time have been committed, and the order cannot be cancelled.</p>
+      <h3>2. Refunds & Reprints</h3>
+      <p>If an item arrives damaged or suffers from a severe manufacturing defect explicitly caused by our printing process, please contact us within 48 hours of delivery with photographic evidence. We will offer a free reprint or a full refund at our discretion.</p>
+      <p>We do not offer refunds for design flaws inherent in the STL file provided by the user.</p>
+    </section>
+
+    <!-- CONTACT US -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>If you have any questions about your order, our policies, or custom bulk requirements, please reach out to us:</p>
+      <ul>
+        <li><strong>Email:</strong> support@voxelit.dev</li>
+        <li><strong>Phone:</strong> +91 99999 00000</li>
+        <li><strong>Operating Address:</strong> Voxelit Labs, Chennai, Tamil Nadu, India 600001</li>
+      </ul>
+      <p>We aim to respond to all inquiries within 24 business hours.</p>
+    </section>
+
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('#tabs a');
+    const sections = document.querySelectorAll('section');
+
+    function switchTab(hash) {
+      if (!hash) return;
+      tabs.forEach(t => t.classList.remove('active'));
+      sections.forEach(s => s.classList.remove('active'));
+
+      const targetTab = document.querySelector(`#tabs a[href="${hash}"]`);
+      const targetSec = document.querySelector(hash);
+
+      if (targetTab && targetSec) {
+        targetTab.classList.add('active');
+        targetSec.classList.add('active');
+      }
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', e => {
+        // Let the default hash navigation happen, but update UI
+        setTimeout(() => switchTab(window.location.hash), 10);
+      });
+    });
+
+    // Initial load
+    if (window.location.hash) {
+      switchTab(window.location.hash);
+    }
+  </script>
+</body>
+</html>

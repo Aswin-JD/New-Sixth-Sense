@@ -1,0 +1,19 @@
+# PrintForge — Vercel deployment
+
+# Vercel build output
+.vercel/
+.vercel
+
+# Sensitive printer credentials — never commit
+bambu.config.json
+
+# Local order queue (replaced by Vercel KV in production)
+orders.json
+temp_print_files/
+
+# macOS
+.DS_Store
+
+# node
+node_modules/
+npm-debug.log*

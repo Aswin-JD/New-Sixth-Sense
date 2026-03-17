@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rewrites": [
+    { "source": "/admin",             "destination": "/admin.html" },
+    { "source": "/admin-login",       "destination": "/admin-login.html" },
+    { "source": "/api/orders/(.*)",   "destination": "/api/orders/[id]" },
+    { "source": "/api/orders",        "destination": "/api/orders" },
+    { "source": "/api/printer-status","destination": "/api/printer-status" },
+    { "source": "/api/admin-login",   "destination": "/api/admin-login" },
+    { "source": "/api/auth/send-otp", "destination": "/api/auth/send-otp" },
+    { "source": "/api/auth/verify-otp","destination": "/api/auth/verify-otp" },
+    { "source": "/api/user/orders",   "destination": "/api/user/orders" },
+    { "source": "/api/user/me",       "destination": "/api/user/me" },
+    { "source": "/api/printer/control", "destination": "/api/printer/control" },
+    { "source": "/api/payments/(.*)", "destination": "/api/payments/$1" },
+    { "source": "/api/(.*)",          "destination": "/api/proxy" }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin",  "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, PATCH, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type" }
+      ]
+    }
+  ]
+}

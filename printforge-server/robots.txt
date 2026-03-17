@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /api/admin-login
+
+Sitemap: https://voxelit.vercel.app/sitemap.xml

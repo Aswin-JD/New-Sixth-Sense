@@ -1,0 +1,21 @@
+{
+  "name": "voxelit",
+  "version": "2.0.0",
+  "description": "Voxelit — 3D Print Shop with Bambu Lab A1 Integration",
+  "scripts": {
+    "start-dev": "vercel dev",
+    "start": "node server.js",
+    "agent": "node print-agent.js",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.3",
+    "google-auth-library": "^10.6.2",
+    "razorpay": "^2.9.6",
+    "resend": "^6.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "ISC"
+}

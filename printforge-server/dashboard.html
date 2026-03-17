@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Dashboard — Voxelit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Cabinet+Grotesk:wght@500;700;800&display=swap">
+  <style>
+    :root {
+      --bg-void:    #080808;
+      --bg-surface: #0f0f0f;
+      --bg-elevated:#161616;
+      --bg-border:  #252525;
+      --ink-primary:#f0ede8;
+      --ink-secondary:#8a8680;
+      --ink-ghost:  #3a3835;
+      --amber:      #e8a020;
+      --amber-glow: rgba(232,160,32,.12);
+      --green:      #22c55e;
+      --red:        #ef4444;
+      --blue:       #3b82f6;
+      --font-display:'Cabinet Grotesk', sans-serif;
+      --font-mono:   'JetBrains Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-void);
+      color: var(--ink-primary);
+      font-family: var(--font-mono);
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+    }
+
+    /* GRAIN & BACKGROUND GRID */
+    body::before {
+      content: ''; position: fixed; inset: 0; pointer-events: none;
+      background-image: linear-gradient(var(--bg-border) 1px, transparent 1px), linear-gradient(90deg, var(--bg-border) 1px, transparent 1px);
+      background-size: 80px 80px; opacity: .12; z-index: 0;
+    }
+
+    /* ── NAV ── */
+    nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 24px 48px;
+      border-bottom: 1px solid var(--bg-border);
+      background: rgba(8,8,8,0.8); backdrop-filter: blur(20px);
+      position: sticky; top: 0; z-index: 100;
+    }
+    .nav-logo {
+      font-family: var(--font-display); font-weight: 800; font-size: 18px;
+      letter-spacing: .12em; text-decoration: none; color: var(--ink-primary);
+      text-transform: uppercase;
+    }
+    .nav-logo span { color: var(--amber); }
+    .nav-actions { display: flex; gap: 16px; align-items: center; }
+
+    .btn {
+      font-family: var(--font-mono); font-size: 10px;
+      letter-spacing: .1em; text-transform: uppercase;
+      border: 1px solid var(--bg-border); background: none;
+      color: var(--ink-primary); padding: 10px 20px;
+      cursor: pointer; transition: all .2s; text-decoration: none;
+      display: inline-flex; align-items: center; gap: 8px;
+    }
+    .btn:hover { border-color: var(--amber); color: var(--amber); }
+    .btn.amber { background: var(--amber); color: var(--bg-void); border-color: var(--amber); font-weight: 700; }
+    .btn.amber:hover { background: #d4911c; }
+
+    /* ── LAYOUT ── */
+    .container { max-width: 1000px; margin: 0 auto; padding: 64px 32px; width: 100%; position: relative; z-index: 1; }
+
+    .header { margin-bottom: 48px; }
+    .header h1 {
+      font-family: var(--font-display); font-size: 40px; font-weight: 800;
+      text-transform: uppercase; letter-spacing: -0.02em; margin-bottom: 8px;
+    }
+    .email-display { font-size: 12px; color: var(--ink-secondary); opacity: 0.7; }
+
+    /* ── ORDERS LIST ── */
+    .order-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--bg-border);
+      margin-bottom: 32px;
+      transition: border-color 0.3s ease;
+    }
+    .order-card:hover { border-color: var(--amber); }
+
+    .order-header {
+      padding: 24px; border-bottom: 1px solid var(--bg-border);
+      display: flex; justify-content: space-between; align-items: center;
+      background: rgba(255,255,255,0.02);
+    }
+    .order-id-group { display: flex; flex-direction: column; gap: 4px; }
+    .order-id { font-size: 10px; color: var(--ink-ghost); text-transform: uppercase; letter-spacing: 0.1em; }
+    .order-date { font-size: 11px; color: var(--ink-secondary); }
+
+    .order-content { padding: 24px; display: flex; gap: 32px; flex-wrap: wrap; }
+    .order-thumb {
+      width: 120px; height: 120px; background: var(--bg-void);
+      border: 1px solid var(--bg-border); flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden;
+    }
+    .order-thumb img { width: 100%; height: 100%; object-fit: cover; }
+    
+    .order-info { flex: 1; min-width: 250px; }
+    .model-name {
+      font-family: var(--font-display); font-size: 20px; font-weight: 700;
+      text-transform: uppercase; margin-bottom: 12px; color: var(--amber);
+    }
+    .order-details { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 20px; }
+    .detail-item { font-size: 11px; color: var(--ink-secondary); }
+    .detail-item span { color: var(--ink-primary); font-weight: 600; margin-left: 4px; }
+
+    /* ── STATUS ── */
+    .status-section { min-width: 200px; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-end; }
+    
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
+      padding: 6px 14px; font-weight: 700;
+    }
+    .badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; }
+    .badge.pending    { background: rgba(232,160,32,.1); color: var(--amber); }
+    .badge.pending::before      { background: var(--amber); }
+    .badge.processing { background: rgba(59,130,246,.1); color: var(--blue); }
+    .badge.processing::before   { background: var(--blue); animation: pulse 1.5s infinite; }
+    .badge.printing   { background: rgba(34,197,94,.1); color: var(--green); }
+    .badge.printing::before     { background: var(--green); animation: pulse 1s infinite; }
+    .badge.done       { background: rgba(34,197,94,.1); color: var(--green); }
+    .badge.done::before         { background: var(--green); }
+    .badge.failed     { background: rgba(239,68,68,.1); color: var(--red); }
+    .badge.failed::before       { background: var(--red); }
+    
+    @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(1.2); } }
+
+    .track-btn {
+      margin-top: auto; border-color: var(--bg-border);
+      font-size: 9px; padding: 8px 16px;
+    }
+
+    .empty-state {
+      text-align: center; padding: 100px 0; color: var(--ink-ghost);
+    }
+    .empty-icon { font-size: 64px; margin-bottom: 24px; opacity: 0.2; }
+
+    footer {
+      margin-top: auto; padding: 48px; border-top: 1px solid var(--bg-border);
+      text-align: center; font-size: 10px; color: var(--ink-ghost);
+      letter-spacing: 0.1em; text-transform: uppercase;
+    }
+
+    @media (max-width: 768px) {
+      nav { padding: 16px 24px; }
+      .container { padding: 40px 20px; }
+      .order-content { gap: 16px; }
+      .status-section { align-items: flex-start; width: 100%; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--bg-border); }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">VOXEL<span>IT</span></a>
+  <div class="nav-actions">
+    <a href="/" class="btn">New Print</a>
+    <button class="btn" onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="header">
+    <div class="email-display" id="userEmailTag">Loading account…</div>
+    <h1>Your Print Jobs</h1>
+  </div>
+
+  <div id="ordersList">
+    <!-- Orders will be injected here -->
+    <div class="empty-state">
+      <div class="empty-icon">📦</div>
+      <p>Fetching your orders from the factory...</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 Voxelit Micro-Factory · Precise. Personal. Professional.
+</footer>
+
+<script>
+  let userEmail = '';
+
+  async function checkAuth() {
+    try {
+      const res = await fetch('/api/user/me');
+      const data = await res.json();
+      if (!data.email) {
+        window.location.href = '/?login=required';
+        return;
+      }
+      userEmail = data.email;
+      document.getElementById('userEmailTag').textContent = userEmail;
+      loadOrders();
+    } catch (err) {
+      console.error('Auth check failed', err);
+    }
+  }
+
+  async function loadOrders() {
+    const list = document.getElementById('ordersList');
+    try {
+      const res = await fetch('/api/user/orders');
+      const orders = await res.json();
+      
+      if (!orders || orders.length === 0) {
+        list.innerHTML = `
+          <div class="empty-state">
+            <div class="empty-icon">📂</div>
+            <p>No orders found for this account.</p>
+            <a href="/" class="btn amber" style="margin-top:24px">Start Printing</a>
+          </div>
+        `;
+        return;
+      }
+
+      list.innerHTML = orders.map(o => `
+        <div class="order-card">
+          <div class="order-header">
+            <div class="order-id-group">
+              <span class="order-id">Order #${o.id}</span>
+              <span class="order-date">${new Date(o.createdAt).toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' })}</span>
+            </div>
+            <div class="order-price" style="font-weight:700; color:var(--ink-primary);">₹ ${o.price.toFixed(2)}</div>
+          </div>
+          <div class="order-content">
+            <div class="order-thumb">
+              ${o.thumb ? `<img src="${o.thumb}" alt="">` : `<div style="font-size:24px;opacity:0.2">?</div>`}
+            </div>
+            <div class="order-info">
+              <div class="model-name">${o.modelName}</div>
+              <div class="order-details">
+                <div class="detail-item">Material:<span>${o.material || 'PLA'}</span></div>
+                <div class="detail-item">Quality:<span>${o.quality || 'Standard'}</span></div>
+                <div class="detail-item">Color:<span>${o.color || 'White'}</span></div>
+                <div class="detail-item">Qty:<span>${o.quantity || 1}</span></div>
+              </div>
+            </div>
+            <div class="status-section">
+              ${badgeHTML(o.status)}
+              <a href="/track.html?id=${o.id}" class="btn track-btn">Track Progress →</a>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+    } catch (err) {
+      list.innerHTML = `<div class="empty-state">Error loading orders: ${err.message}</div>`;
+    }
+  }
+
+  function badgeHTML(status) {
+    const labels = {
+      pending:      '⏳ Pending',
+      processing:   '⚙️ Processing',
+      downloading:  '⬇️ Downloading',
+      slicing:      '🔪 Slicing',
+      uploading:    '📤 Uploading',
+      starting_print:'🚀 Starting',
+      printing:     '🖨️ Printing',
+      done:         '✅ Done',
+      failed:       '❌ Failed',
+      cancelled:    '🚫 Cancelled',
+      refunded:     '💸 Refunded'
+    };
+    const cls = ['processing','downloading','slicing','uploading','starting_print'].includes(status) ? 'processing' : status;
+    return `<span class="badge ${cls}">${labels[status] || status}</span>`;
+  }
+
+  function logout() {
+    document.cookie = "pf_user_token=; path=/; expires=Thu, 01 Jan 1970 00:00:01 GMT;";
+    window.location.href = '/';
+  }
+
+  // Init
+  checkAuth();
+</script>
+</body>
+</html>
